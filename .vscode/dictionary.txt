@@ -136,6 +136,7 @@ modname
 monkeypatch
 myproject
 mypy
+mypyc
 namedtuples
 nanddev
 netdev
