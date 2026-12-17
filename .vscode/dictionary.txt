@@ -5,6 +5,8 @@ apei
 appdir
 appimage
 appinfo
+archflags
+archs
 asyncio
 autodoc
 automodule
@@ -26,6 +28,7 @@ contig
 coveragerc
 coverallsapp
 cpufreq
+cpython
 crtc
 ctypes
 dapm
@@ -36,6 +39,7 @@ datatable
 datatables
 debugpy
 dedup
+delocate
 devtype
 dimm
 displayid
@@ -59,6 +63,7 @@ evsel
 excinfo
 extern
 extid
+extractall
 filevers
 flathub
 foxundermoon
@@ -69,10 +74,12 @@ genradix
 globaltoc
 gmock
 handoff
+hashlib
 hctx
 hdesc
 hdev
 hentry
+hexdigest
 hibyte
 hidinput
 hists
@@ -105,6 +112,7 @@ launchable
 lextudio
 lhash
 libbpf
+libcrypto
 libera
 libjsonnet
 librsvg
@@ -112,6 +120,7 @@ libsonnet
 libudev
 libusb
 linters
+lipo
 llist
 lobyte
 lockless
@@ -187,6 +196,7 @@ rstcheck
 rsvg
 rtds
 rtnl
+rustup
 safel
 sbclaude
 schemafile
@@ -199,12 +209,14 @@ shellcheck
 shellformat
 shopt
 shost
+shutil
 sifrpc
 signtool
 snapcore
 snapcraft
 soupsieve
 sphinxcontrib
+splitlines
 srcu
 statusline
 strlist
@@ -228,6 +240,9 @@ udvare
 umem
 undraft
 undrafted
+urllib
+urlopen
+urlretrieve
 usbd
 usbkb
 validaity
